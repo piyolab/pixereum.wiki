@@ -1,2 +1,2 @@
-Truffle
+# Truffle
  `$ npm install -g truffle`
